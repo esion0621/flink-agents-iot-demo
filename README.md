@@ -5,6 +5,8 @@
 > **注意**：本 Demo 尚处于早期阶段，后续会持续更新优化。欢迎 Star & Watch 关注进展。
 
 ---
+<img width="1630" height="758" alt="批注 2026-07-08 100636" src="https://github.com/user-attachments/assets/6b2e361d-9a40-4b56-866f-62e2c70dfc28" />
+
 
 ## 设计理念
 
@@ -21,26 +23,8 @@
 
 ## 架构总览
 
-<!-- INSERT_IMAGE: docs/architecture.png -->
-```
-┌──────────┐   POST /api/alerts   ┌──────────────┐   追加写入          ┌──────────────┐   轮询检测(2s)  ┌──────────────┐
-│  浏览器   │ ──────────────────▶ │ Spring Boot  │ ────────────────▶ │ alerts_in     │ ──────────────▶ │              │
-│ (HTML)   │                     │ (port 8888)  │   告警文件         │ .jsonl        │   PollingSource │   Flink     │
-│          │ ◀── WebSocket ────── │              │ ◀──────────────── │              │                │   ReAct     │
-│ 实时面板  │                     │  轮询扫描(2s)  │   读取诊断结果      │ diagnosis_out │ ◀────────────── │   Agent     │
-└──────────┘                     └──────────────┘                    │ .jsonl        │   立即 flush    │   Job       │
-                                                                      └──────────────┘                 └──────────────┘
-                                                                                                            │
-                                                                                                     调用 Tool(同步)
-                                                                                                            │
-                                                                                                   ┌────────────────┐
-                                                                                                   │  Ollama 本地    │
-                                                                                                   │  qwen2:0.5b    │
-                                                                                                   │  localhost:11434│
-                                                                                                   └────────────────┘
-```
+<img width="5789" height="1349" alt="deepseek_mermaid_20260708_648113" src="https://github.com/user-attachments/assets/13ff16c4-a7f7-496c-ac59-d78a7b4b15d2" />
 
-<!-- INSERT_IMAGE: docs/web-ui.png -->
 
 ## 业务场景
 
@@ -367,7 +351,4 @@ ollama list
 
 ---
 
-## License
-
-MIT
 
