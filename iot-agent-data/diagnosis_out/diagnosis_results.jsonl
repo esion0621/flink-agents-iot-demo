@@ -1,0 +1,10 @@
+{"device_id":"AHU-3F-07","root_cause":"unknown","action":"monitor_only","priority":"LOW","summary":"{\"action\":\"final_answer\",\"root_cause\":\"cause\",\"action\":\"create_work_order\",\"priority\":\"HIGH\",\"summary\":\"vibration sensor alert\", \"evidence\":[\"device_id\":\"AHU-3F-07\",\"device_type\":\"air_handler\",\"alert_metric\":\"vibration\",\"current_value\":\"8.70\",\"threshold\":\"4.50\",\"location\":\"3æ¥¼æºæ¿\"]}","evidence":[]}
+{"device_id":"PUMP-B1-01","root_cause":"sensor_vibration","action":"create_work_order","priority":"HIGH","summary":"text","evidence":[]}
+{"device_id":"CHILLER-ROOF-01","root_cause":"pressure sensor alarm","action":"create_work_order","priority":"MEDIUM","summary":"Pressure sensor alarm","evidence":["LLM: step1"]}
+{"device_id":"AHU-3F-05","root_cause":"temperature anomaly","action":"create_work_order","priority":"MEDIUM","summary":"Temperature anomaly detected.","evidence":["LLM: device_id: AHU-3F-05","LLM: temperature: 32.00","LLM: threshold: 30.00","LLM: location: 3æ¥¼æºæ¿"]}
+{"device_id":"AHU-3F-07","root_cause":"sensor_alert","action":"final_answer","priority":"LOW","summary":"","evidence":[]}
+{"device_id":"AHU-3F-010","root_cause":"cause","action":"create_work_order","priority":"MEDIUM","summary":"vibration sensor alert","evidence":["LLM: step1"]}
+{"device_id":"AHU-3F-010","root_cause":"temperature anomaly","action":"create_work_order","priority":"MEDIUM","summary":"Temperature anomaly detected.","evidence":["LLM: device_id: AHU-3F-010","LLM: temperature: 8.40","LLM: threshold: 9.40","LLM: location: 3æ¥¼æºæ¿"]}
+{"device_id":"AHU-3F-010","root_cause":"temperature anomaly","action":"final_answer","priority":"LOW","summary":"","evidence":[]}
+{"device_id":"AHU-3F-010","root_cause":"temperature anomaly","action":"create_work_order","priority":"MEDIUM","summary":"Temperature anomaly detected at AHU-3F-010. The temperature is currently 2.00°C and falls below the threshold of 9.40°C. The device is functioning normally.","evidence":["LLM: step1"]}
+{"device_id":"AHU-3F-07","root_cause":"sensor_alert","action":"final_answer","priority":"LOW","summary":"","evidence":[]}

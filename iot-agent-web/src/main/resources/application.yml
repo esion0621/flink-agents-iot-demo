@@ -1,0 +1,10 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: iot-agent-web
+
+logging:
+  level:
+    com.example: INFO

@@ -1,0 +1,10 @@
+{"device_id":"AHU-3F-07","device_type":"air_handler","metric":"vibration","value":8.7,"threshold":4.5,"location":"3楼机房","timestamp":"2026-07-08T09:37:57"}
+{"device_id":"PUMP-B1-01","device_type":"pump","metric":"vibration","value":5.2,"threshold":3.5,"location":"B1水泵房","timestamp":"2026-07-08T09:37:57"}
+{"device_id":"CHILLER-ROOF-01","device_type":"chiller","metric":"pressure","value":0.85,"threshold":0.7,"location":"屋顶冷冻站","timestamp":"2026-07-08T09:37:57"}
+{"device_id":"AHU-3F-05","device_type":"air_handler","metric":"temperature","value":32.0,"threshold":30.0,"location":"3楼机房","timestamp":"2026-07-08T09:37:57"}
+{"device_id":"AHU-3F-07","device_type":"pump","metric":"vibration","value":8.4,"threshold":9.4,"location":"3楼机房","timestamp":"2026-07-08T09:39:42"}
+{"device_id":"AHU-3F-010","device_type":"pump","metric":"vibration","value":8.4,"threshold":9.4,"location":"3楼机房","timestamp":"2026-07-08T09:39:47"}
+{"device_id":"AHU-3F-010","device_type":"pump","metric":"temperature","value":8.4,"threshold":9.4,"location":"3楼机房","timestamp":"2026-07-08T09:39:49"}
+{"device_id":"AHU-3F-010","device_type":"chiller","metric":"temperature","value":8.4,"threshold":9.4,"location":"3楼机房","timestamp":"2026-07-08T09:39:51"}
+{"device_id":"AHU-3F-010","device_type":"chiller","metric":"temperature","value":2,"threshold":9.4,"location":"3楼机房","timestamp":"2026-07-08T09:39:56"}
+{"device_id":"AHU-3F-07","device_type":"air_handler","metric":"vibration","value":8.7,"threshold":7.7,"location":"3楼机房","timestamp":"2026-07-08T09:57:32"}
