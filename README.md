@@ -348,7 +348,16 @@ public void run(SourceContext<String> ctx) throws Exception {
 # 确认 Ollama 模型名（可能与上述不同，以实际为准）
 ollama list
 ```
+---
+
+## 感谢
+
+感谢 Apache Flink 社区提供的卓越开源流处理框架，以及 Ollama 项目让本地大模型部署如此简单。感谢所有开源贡献者。
 
 ---
+
+## License
+
+MIT
 
 
